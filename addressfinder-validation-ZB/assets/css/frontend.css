@@ -1,0 +1,4 @@
+/* Keep AddressFinder suggestions visible above sticky headers/modals */
+.af_list,
+.af_loader { z-index: 99999 !important; }
+.af_list { max-height: 320px; overflow: auto; }
